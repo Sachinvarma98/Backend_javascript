@@ -1,0 +1,22 @@
+{
+  "name": "chaibackend",
+  "version": "1.0.0",
+  "description": "a basic app to deploy",
+  "keywords": [
+    "node",
+    "chai"
+  ],
+  "license": "ISC",
+  "author": "sachin",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.jsx"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.11",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "tailwindcss": "^4.1.11"
+  }
+}
